@@ -1,1 +1,1 @@
-Copyright © Leon Starr, 2000, 2026
+Copyright © Leon Starr, 2026
