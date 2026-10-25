@@ -4,7 +4,8 @@ Cued Pace Program exists, then a synchronous mode switch must be happening.
 **Key letter:** `UPROG`
 
 ### Identifiers
-1. Name
+1. Cued program
+2. Controlling program
 
 ### Attributes
 
