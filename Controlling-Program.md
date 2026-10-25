@@ -1,13 +1,9 @@
 This is the Pace Program currently timing pace activity in the Organ.
 
-**Key letter:** `CPROG`
-
 ### Identifiers
 1. Name
+2. Organ
 
 ### Attributes
 
-#### Name
-The Pace Program Name.
-
-**Type:** Referential [[R21]]
+No non referential attributes
