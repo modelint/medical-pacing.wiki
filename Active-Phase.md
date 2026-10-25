@@ -18,12 +18,4 @@ To avoid competing and contradictory schedules, only one Active Phase can exist 
 
 ### Attributes
 
-#### Organ
-The Active Phase is occurring in this Organ.
-
-**Type:** Referential [[R16]]
-
-#### Current event
-The Event most recently experienced in the Organ.
-
-**Type:** Referential [[R16]]
+No non-referential attributes
