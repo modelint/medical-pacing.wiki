@@ -8,12 +8,4 @@ Cued Pace Program exists, then a synchronous mode switch must be happening.
 
 ### Attributes
 
-#### Name
-The Pace Program Name.
-
-**Type:** Referential [[R21]]
-
-#### Controlling program
-The Cued Pace Program will take over from this Controlling Pace Program.
-
-**Type:** Referential [[R20]]
+No non referential attributes
