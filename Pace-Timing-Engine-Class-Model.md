@@ -10,7 +10,7 @@ _Link to the .xcm file to be added._
 + [[Active Phase]]
 + [[Client Task]]
 + [[Client Terminated Task Window]]
-+ [[Controlling Pace Program]]
++ [[Controlling Program]]
 + [[Cued Pace Program]]
 + [[Dormant Pace Program]]
 + [[Event]]
