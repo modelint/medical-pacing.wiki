@@ -1,4 +1,4 @@
-The Pace Program currently timing pace activity in the Organ.
+The Pace Program currently timing pace activity in the [[Organ]].
 
 ### Identifiers
 1. Name
