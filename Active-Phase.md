@@ -1,4 +1,4 @@
-A predefined schedule of activities must be initiated whenever an [[Intrinsic Event]] or [[Delivered Event]] happens. This schedule
+A predefined schedule of activities must be initiated whenever an [[Intrinsic Event]] or [[Pace Event]] happens. This schedule
 controls the sensing and pacing activity in the [[Organ]] until the next [[Event]] occurs. Each type of Event triggers a
 specific schedule.
 
