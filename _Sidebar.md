@@ -1,13 +1,3 @@
-### [[The requirements]]
-
----
-
-### [[The System and its Domains]]
-
-[[Domain diagram]]
-
----
-
 ### [[Pace Engine Domain]]
 
 ### [[Pace Program Subsystem]]
