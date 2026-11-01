@@ -1,18 +1,13 @@
 ### Subsystem description
 
-In this subsystem we define the structure and content of a Pace Program.
+This subsystem defines the structure and content of a Pace Program.
 
-These are all the elements necessary to define the required timing and actions
-
-#### Pace Program Class Diagram
+#### Class Diagram
 
 [[images/pace-program.svg]]
 
 [download pdf](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/pace-program-subsystem/class-model/pace-program.pdf)
 
-#### Class Model Text ✍🏻
-
-_Link to the .xcm file to be added._
 
 #### Classes
 + [[Active Phase]]
