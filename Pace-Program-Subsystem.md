@@ -1,10 +1,14 @@
+### Subsystem description
+
 In this subsystem we define the structure and content of a Pace Program.
 
 These are all the elements necessary to define the required timing and actions
 
-#### Pace Program Class Model
+#### Pace Program Class Diagram
 
-_Class diagram to be added._
+[[images/pace-program.svg]]
+
+[download pdf](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/pace-program-subsystem/class-model/pace-program.pdf)
 
 #### Class Model Text ✍🏻
 
