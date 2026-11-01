@@ -14,11 +14,7 @@
 
 ### [[Pace Program Subsystem]]
 
-### [[Pace Program Class Model]]
-
 ### [[Active Phase Subsystem]]
-
-### [[Active Phase Class Model]]
 
 #### [[Pace Timing Engine]]
 
