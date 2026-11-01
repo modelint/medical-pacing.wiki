@@ -1,0 +1,1 @@
+This system describes the activity of a running pace program.
