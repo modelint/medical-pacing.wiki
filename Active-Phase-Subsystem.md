@@ -14,3 +14,10 @@ This system describes the activity of a running pace program.
 + [[R51]]
 + [[R53]]
 + [[R54]]
+
+#### Lifecycle State Machine Diagrams]]
+
++ [[Active Pace Period Lifecycle]]
++ [[Active Phase Lifecycle]]
++ [[Active Program Lifecycle]]
++ [[Open Window Lifecycle]]
