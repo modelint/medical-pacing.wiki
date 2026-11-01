@@ -10,8 +10,6 @@
 
 ### [[Pace Engine Service Domain]]
 
-### Pace Timing Engine Models
-
 ### [[Pace Program Subsystem]]
 
 ### [[Active Phase Subsystem]]
