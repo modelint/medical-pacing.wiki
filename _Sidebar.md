@@ -4,8 +4,6 @@
 
 ### [[Active Phase Subsystem]]
 
-#### [[Pace Timing Engine]]
-
 ---
 
 ### [[Document Register]]
