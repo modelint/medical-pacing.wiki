@@ -2,7 +2,7 @@
 
 This system describes the activity of a running pace program.
 
-[[images/active-phase.svg]]
+[![download as pdf](https://github.com/modelint/medical-pacing/raw/main/pacing-domain/active-phase-subsystem/class-model/active-phase.svg)](https://github.com/modelint/medical-pacing/raw/main/pacing-domain/active-phase-subsystem/class-model/active-phase.svg)
 
 [download as pdf](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/active-phase-subsystem/class-model/active-phase.pdf)
 
