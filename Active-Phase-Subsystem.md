@@ -2,7 +2,8 @@
 
 This system describes the activity of a running pace program.
 
-[Class Diagram](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/active-phase-subsystem/class-model/active-phase.pdf)
+[Class Diagram svg](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/active-phase-subsystem/class-model/active-phase.svg)
+[Class Diagram pdf](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/active-phase-subsystem/class-model/active-phase.pdf)
 
 #### Classes
 + [[Active Pace Period]]
