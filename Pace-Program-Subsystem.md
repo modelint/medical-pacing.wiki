@@ -4,7 +4,7 @@ This subsystem defines the structure and content of a Pace Program.
 
 #### Class Diagram
 
-[![Class Diagram](images/pace-program.svg)](images/pace-program.svg)
+[![Class Diagram](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/pace-program-subsystem/class-model/pace-program.pdf)](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/pace-program-subsystem/class-model/pace-program.pdf)
 
 [download pdf](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/pace-program-subsystem/class-model/pace-program.pdf)
 
