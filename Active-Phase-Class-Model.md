@@ -1,48 +1,20 @@
-#### Pace Program Class Model
+1. #### Pace Program Class Model
 
-_Class diagram to be added._
+[Class Diagram](https://github.com/modelint/medical-pacing/blob/main/pacing-domain/active-phase-subsystem/class-model/active-phase.pdf)
 
-#### Class Model Text ✍🏻
+#### Class Model Text
 
 _Link to the .xcm file to be added._
 
 #### Classes
++ [[Active Pace Period]]
 + [[Active Phase]]
-+ [[Client Task]]
-+ [[Client Terminated Task Window]]
-+ [[Controlling Program]]
++ [[Active Program]]
 + [[Cued Pace Program]]
-+ [[Dormant Pace Program]]
-+ [[Event]]
-+ [[Intrinsic Event]]
 + [[Open Window]]
-+ [[Organ]]
-+ [[Pace Event]]
-+ [[Pace Program]]
-+ [[Pace Timeout Period]]
-+ [[Region]]
-+ [[Region Schedule]]
-+ [[Region Stimulation]]
-+ [[Task Timeline]]
-+ [[Task Window]]
-+ [[Timed Task Window]]
 
 #### Relationships
-+ [[R1]]
-+ [[R2]]
-+ [[R3]]
-+ [[R4]]
-+ [[R5]]
-+ [[R6]]
-+ [[R8]]
-+ [[R9]]
-+ [[R10]]
-+ [[R11]]
-+ [[R12]]
-+ [[R13]]
-+ [[R14]]
-+ [[R16]]
-+ [[R17]]
-+ [[R19]]
-+ [[R20]]
-+ [[R21]]
++ [[R50]]
++ [[R51]]
++ [[R53]]
++ [[R54]]
