@@ -1,15 +1,9 @@
 ## Medical Pacing Case Study Wiki
 
-So, what does an unambiguous, executable, and platform agnostic statement of a system's required behavior look like?
+The pace engine service schedules the sensing and pacing activity of an implanted medical pacing device.
 
-That's the objective of this case study.
-
-The example system's purpose is to schedule the sensing and pacing activity of an implanted medical pacing device.
 The cardiac pacemaker is the inspiration, but the models are expressed in terms of Organs, Regions and Events so that
 the same timing rules could, in principle, pace some other part of the body.
-
-This case is chosen because it is a safety critical, real-time system where the timing rules are subtle and the
-consequences of an ambiguous requirement are severe. It is exactly the kind of system where precise models pay off.
 
 ### From concept to models
 
