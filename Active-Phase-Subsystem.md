@@ -15,7 +15,7 @@ This system describes the activity of a running pace program.
 + [[R53]]
 + [[R54]]
 
-#### Lifecycle State Machine Diagrams]]
+#### Lifecycle State Machine Diagrams
 
 + [[Active Pace Period Lifecycle]]
 + [[Active Phase Lifecycle]]
