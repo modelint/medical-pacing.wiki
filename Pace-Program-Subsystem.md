@@ -10,15 +10,10 @@ This subsystem defines the structure and content of a Pace Program.
 
 
 #### Classes
-+ [[Active Phase]]
 + [[Client Task]]
 + [[Client Terminated Task Window]]
-+ [[Controlling Program]]
-+ [[Cued Pace Program]]
-+ [[Dormant Pace Program]]
 + [[Event]]
 + [[Intrinsic Event]]
-+ [[Open Window]]
 + [[Organ]]
 + [[Pace Event]]
 + [[Pace Program]]
