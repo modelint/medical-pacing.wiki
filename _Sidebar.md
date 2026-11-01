@@ -18,6 +18,8 @@
 
 ### [[Active Phase Subsystem]]
 
+### [[Active Phase Class Model]]
+
 #### [[Pace Timing Engine]]
 
 ---
