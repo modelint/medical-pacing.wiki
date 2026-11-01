@@ -1,4 +1,4 @@
-#### Pace Timing Engine Class Diagram ✍🏻
+#### Pace Program Class Model
 
 _Class diagram to be added._
 
