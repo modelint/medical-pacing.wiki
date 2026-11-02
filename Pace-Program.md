@@ -11,4 +11,4 @@ in an Organ.
 #### Name
 Any name describing the purpose of the program. Cardiac Pace Programs will use a standard naming scheme, a name like `DDD` or `AAI`.
 
-**Type:** Name
+**Type:** Program Name -> Name
