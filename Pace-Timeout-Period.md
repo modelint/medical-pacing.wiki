@@ -19,7 +19,7 @@ Multiple Time Periods may be running at the same time.
 #### Name
 A name describing the period such as atrial-atrial or AA.
 
-**Type:** Name
+**Type:** PTP Name -> Name
 
 #### Inhibited
 Normally a Pace Timeout Period inhibits pacing when an Intrinsic Event is detected. Triggered cardiac modes, however, require that a Pace Event be delivered synchronously with a detected Intrinsic Event.
