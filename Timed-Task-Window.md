@@ -1,7 +1,7 @@
 A Timed Task Window is open for a period of time specified by its Duration. When the time limit is reached, or the
 Active Phase resets - whichever comes first, the Timed Task Window is closed.
 
-**Key letter:** `TWIN`
+**Key letter:** TWIN
 
 ### Identifiers
 1. 1. Sequence + Timeline + Program + Region + Event
