@@ -10,6 +10,7 @@ This subsystem defines the structure and content of a Pace Program.
 
 
 #### Classes
++ [[Activity]]
 + [[Client Terminated Task Window]]
 + [[Event]]
 + [[Intrinsic Event]]
