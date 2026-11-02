@@ -20,4 +20,4 @@ a Pace Event like a `VP` results in different sensing afterward than an intrinsi
 #### Code
 Events are named using a manufacturer specific or standard alphanumeric code. For example, cardiac names are typically `AP`, `AS`, `VP`, `VS`.
 
-**Type:** Event Code -> Name
+**Type:** Event Code -> Short Name -> Name
