@@ -1,19 +1,14 @@
-A Client Terminated Task Window will remain open until signaled by the Client Task or until the Active Phase
-terminates. Note that the Client Task may leave its window open indefinitely and rely upon the resetting of the Active
-Phase to close the window.
+This window remains open until its either its task or the [[Active Phase]]
+terminates, whichever comes first. The associated task may leave its window open indefinitely and rely upon the resetting of the Active
+Phase to close the window. This will only be a problem if there are other windows waiting to open in the same Active Phase.
 
-In cardiac pacing modes, for example, the alert window opens and remains open until it is reset by the Active Phase. So
-either a Pace Timeout Period expires or an R or P is sensed. No signal is ever sent from the Client Task to the window
-to explicitly close it.
+In cardiac pacing modes, for example, the alert window opens and remains open until it is reset by the Active Phase.
 
 **Key letter:** `CTWIN`
 
 ### Identifiers
-1. ID
+1. Sequence + Timeline + Program + Region + Event
 
 ### Attributes
 
-#### ID
-The Task Window ID.
-
-**Type:** Referential [[R8]]
+No non referential attributes
