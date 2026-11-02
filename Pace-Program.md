@@ -1,4 +1,4 @@
-A Pace Program is the set of specifications that define the relative timing of signal monitoring and pace delivery
+The set of specifications that define the relative timing of signal monitoring and pace delivery
 in an Organ.
 
 **Key letter:** `PPROG`
