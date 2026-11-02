@@ -5,7 +5,7 @@ pace event is delivered.
 A Time Period is initiated by the arrival of either an intrinsic or a delivered event. When a Time Period times out it
 generates a Delivered Event. A single Intrinsic Event is designated as the Event which interrupts the Time Period.
 
-[[images/pace-timeout-period-10.png]]
+[[images/ptp-10.png]]
 
 Multiple Time Periods may be running at the same time.
 
