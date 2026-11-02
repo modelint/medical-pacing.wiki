@@ -13,28 +13,12 @@ Timeline has no effect on the Active Phase.
 **Key letter:** `TWIN`
 
 ### Identifiers
-1. ID
+1. Sequence + Timeline + Program + Region + Event
 
 ### Attributes
 
-#### ID
-An invented identifier.
+#### Sequence
+Task Windows are numbered from 1 ascending starting at the beginning of a Timeline.
 
-**Type:** Invented ID
+**Type:** Ordinal
 
-#### Timeline + Program name + Region + Event
-The Task Window is defined inside this Task Timeline.
-
-**Type:** Referential [[R5]]
-
-#### Task to invoke
-The Client Task invoked when this Task Window opens.
-
-**Type:** Referential [[R17]]
-
-#### Next window
-The Task Window to be opened when this Task Window closes.
-
-**Constraint:** The Next Task Window must be sequenced in the same Task Timeline as this Task Window. So `Next_window.Timeline == self.Timeline`
-
-**Type:** Referential [[R9]]
