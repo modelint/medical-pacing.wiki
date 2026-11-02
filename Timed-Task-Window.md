@@ -4,16 +4,11 @@ Active Phase resets - whichever comes first, the Timed Task Window is closed.
 **Key letter:** `TWIN`
 
 ### Identifiers
-1. ID
+1. 1. Sequence + Timeline + Program + Region + Event
 
 ### Attributes
 
-#### ID
-The Task Window ID.
-
-**Type:** Referential [[R8]]
-
 #### Duration
-The amount of time this Task Window will stay open.
+The amount of time this Task Window will remain open.
 
-**Type:** TimeInMsec
+**Type:** Duration
