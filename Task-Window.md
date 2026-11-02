@@ -13,14 +13,14 @@ Timeline has no effect on the Active Phase.
 **Key letter:** `TWIN`
 
 ### Identifiers
-1. ID
+1. Sequence + Timeline + Program + Region + Event
 
 ### Attributes
 
-#### ID
-An invented identifier.
+#### Sequence
+Task Windows are numbered from 1 ascending starting at the beginning of a Timeline.
 
-**Type:** Invented ID
+**Type:** Ordinal
 
 #### Timeline + Program name + Region + Event
 The Task Window is defined inside this Task Timeline.
