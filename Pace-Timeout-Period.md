@@ -12,14 +12,14 @@ Multiple Time Periods may be running at the same time.
 **Key letter:** `PTMOUT`
 
 ### Identifiers
-1. ID + Program name
+1. Name + Program
 
 ### Attributes
 
-#### ID
-An invented identifier.
+#### Name
+A name describing the period such as atrial-atrial or AA.
 
-**Type:** Invented ID
+**Type:** Name
 
 #### Inhibited
 Normally a Pace Timeout Period inhibits pacing when an Intrinsic Event is detected. Triggered cardiac modes, however, require that a Pace Event be delivered synchronously with a detected Intrinsic Event.
