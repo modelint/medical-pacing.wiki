@@ -4,7 +4,7 @@ Active Phase resets - whichever comes first, the Timed Task Window is closed.
 **Key letter:** TWIN
 
 ### Identifiers
-1. 1. Sequence + Timeline + Program + Region + Event
+1. Sequence + Timeline + Program + Region + Event
 
 ### Attributes
 
