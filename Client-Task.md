@@ -10,4 +10,4 @@ The algorithm, process or other client entity to be invoked at the beginning of 
 #### ID
 An invented identifier.
 
-**Type:** Invented ID
+**Type:** Client ID -> Nominal
