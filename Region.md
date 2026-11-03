@@ -15,9 +15,4 @@ respect to one another.
 #### Name
 The medical term if available, otherwise just make something up that is appropriately descriptive. Examples in the myocardium are: `Ventricle`, `Atrium` or `Right Ventricle`, `Left Ventricle`, `Right Atrium`, `Left Atrium`.
 
-**Type:** Name
-
-#### Organ
-The Organ this Region partially composes.
-
-**Type:** Referential [[R1]]
+**Type:** Region Name -> Name
