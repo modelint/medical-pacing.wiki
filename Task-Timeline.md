@@ -12,6 +12,6 @@ which point it informs us that it has terminated. If time runs out, we must tell
 ### Attributes
 
 #### ID
-An invented identifier.
+A numbered ID such as `TLINE1`, `TLINE2`, ...
 
 **Type:** Timeline ID -> Nominal
