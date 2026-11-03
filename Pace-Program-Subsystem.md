@@ -40,6 +40,3 @@ This subsystem defines the structure and content of a Pace Program.
 + [[R14]]
 + [[R15]]
 + [[OR18]]
-+ [[R19]]
-+ [[R20]]
-+ [[R21]]
