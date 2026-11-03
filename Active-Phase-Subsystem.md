@@ -16,6 +16,7 @@ This system describes the activity of a running pace program.
 #### Relationships
 + [[R50]]
 + [[R51]]
++ [[R52]]
 + [[R53]]
 + [[R54]]
 
