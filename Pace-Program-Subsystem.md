@@ -32,7 +32,7 @@ This subsystem defines the structure and content of a Pace Program.
 + [[R4]]
 + [[R5]]
 + [[R6]]
-+ [[R8]]
++ [[R7]]
 + [[R9]]
 + [[R10]]
 + [[R12]]
