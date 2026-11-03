@@ -4,7 +4,7 @@ Sensing and interval computation algorithms must be triggered at specific times 
 In some cases an algorithm runs until it has completed its objective (perhaps it is trying to detect a future Event) at
 which point it informs us that it has terminated. If time runs out, we must tell the algorithm to terminate.
 
-**Key letter:** `TLINE`
+**Key letter:** `TL`
 
 ### Identifiers
 1. ID + Program + Region + Event
@@ -12,6 +12,6 @@ which point it informs us that it has terminated. If time runs out, we must tell
 ### Attributes
 
 #### ID
-A numbered ID such as `TLINE1`, `TLINE2`, ...
+A numbered ID such as `TL1`, `TL2`, ...
 
 **Type:** Timeline ID -> Nominal
