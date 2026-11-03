@@ -11,12 +11,4 @@ it influences activity in the Ventricle.
 
 ### Attributes
 
-#### Region
-Stimulation occurs in this Region.
-
-**Type:** Referential [[R2]]
-
-#### Event
-The Event that introduces electrical activity in the Region.
-
-**Type:** Referential [[R2]]
+No non-referential attributes
