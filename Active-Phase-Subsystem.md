@@ -10,7 +10,7 @@ This system describes the activity of a running pace program.
 + [[Active Pace Period]]
 + [[Active Phase]]
 + [[Active Program]]
-+ [[Cued Pace Program]]
++ [[Cued Program]]
 + [[Open Window]]
 
 #### Relationships
