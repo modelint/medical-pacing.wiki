@@ -13,8 +13,8 @@ To avoid competing and contradictory schedules, only one Active Phase can exist 
 **Key letter:** `APHASE`
 
 ### Identifiers
-1. Organ
-2. Current event
+1. Active program
+2. Initiating event
 
 ### Attributes
 
