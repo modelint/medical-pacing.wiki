@@ -3,7 +3,7 @@ controls the sensing and pacing activity in the [[Organ]] until the next [[Event
 specific schedule.
 
 The Active Phase represents the period of time initiated by the arrival of the most recent Event through to the arrival
-of the next. The Active Phase resets itself when an Event occurs by terminating all running schedules and
+of the next. The Active Phase resets itself when an Event occurs by terminating all running [[Region Schedule]]s and
 then invoking those schedules determined by the newly occurring Event.
 
 [[images/active-phase-10.png]]
