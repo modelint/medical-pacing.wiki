@@ -8,7 +8,7 @@ then invoking those schedules determined by the newly occurring Event.
 
 [[images/active-phase-10.png]]
 
-To avoid competing and contradictory schedules, only one Active Phase can exist at a time.
+To avoid competing and contradictory schedules, only one Active Phase can exist at a time for a paced Organ.
 
 **Key letter:** `APHASE`
 
