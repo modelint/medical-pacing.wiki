@@ -9,12 +9,4 @@ process. It opens, activates a Client Task, eventually closes and triggers the o
 
 ### Attributes
 
-#### Timeline ID + Program name + Region + Event
-The Open Window is defined inside this Task Timeline.
-
-**Type:** Referential [[R6]]
-
-#### Task window ID
-The Task Window that is open.
-
-**Type:** Referential [[R6]]
+No non-referential attributes
