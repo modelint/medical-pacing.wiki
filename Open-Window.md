@@ -5,7 +5,7 @@ process. It opens, activates a Client Task, eventually closes and triggers the o
 **Key letter:** `OWIN`
 
 ### Identifiers
-1. Timeline ID + Program name + Region + Event + Task window ID
+1. Task window + Timeline + Program + Region + Event
 
 ### Attributes
 
